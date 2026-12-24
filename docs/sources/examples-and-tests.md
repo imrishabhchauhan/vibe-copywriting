@@ -47,3 +47,23 @@ Rules that were kept in every run and are not in the skill, or only as half a li
 | "Write: reply to this email" for a missing way to cancel | No invented way. Name the gap |
 | Short screen text in films | The screen text alone tells the story, for people without sound |
 | Characters counted by the model beside 319 ad lines: 2 wrong, each by 1 | The script is a check, not a rescue |
+
+## Four other skills, tested in December 2026
+
+We read [marketingskills](https://github.com/coreyhaines31/marketingskills) by Corey Haines (copywriting, social, content strategy, marketing psychology) and [humanizer](https://github.com/blader/humanizer), both MIT, and tested them against this skill. Another company's model wrote the tasks and the points to check, before it saw any answer. Each task ran twice.
+
+**Selling, plans, doubts and pressure: 12 tasks, 120 points**
+
+| No skill | This skill, 1.0.3 | marketingskills | This skill with two new files |
+|---|---|---|---|
+| 91% | 88% | 92% | 88% |
+
+No difference that counts. A strong model already knows this. We had written one file about content plans and one about doubts, urgency and the law. Asked for 12 facts from them, the bare model gave 55 of 56 points. Both files stayed out.
+
+**Making a text sound human: 20 new tasks, 240 points**
+
+| No skill | This skill, 1.0.3 | humanizer | This skill, 1.1.0 |
+|---|---|---|---|
+| 93% | 93% | 97% | 96% |
+
+Here `humanizer` was better. It protects quotes, conditions and the strength of an opinion, and it leaves a good text alone. Version 1.1.0 does this too, in its own words. In a blind ranking of the last 10 tasks by the other model, 1.1.0 came first 8 times, `humanizer` 6, version 1.0.3 4 and no skill 2 times out of 20.

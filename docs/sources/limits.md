@@ -29,6 +29,7 @@ All pages were opened on 24 December 2026. "Aim" values without a source in this
 | simple-english | 20 words in an instruction, 25 in a description; 53 rules. The standard itself was not opened | https://en.wikipedia.org/wiki/Simplified_Technical_English |
 | social | LinkedIn post 3,000 characters | https://learn.microsoft.com/en-us/linkedin/compliance/integrations/shares/ugc-post-api |
 | social | Instagram caption 2,200 characters | https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-user/media.md |
+| social | Instagram: up to 5 hashtags for each post | https://help.instagram.com/351460621611097 |
 | social | Instagram bio 150 characters | https://help.instagram.com/728994388226960/ (read through a search index) |
 | social | X: 280, a link counts 23, an emoji 2, wide letters 2 | https://docs.x.com/fundamentals/counting-characters |
 | video-scripts | YouTube title 100 characters, description 5,000 | https://support.google.com/youtube/answer/57404 |
@@ -37,5 +38,4 @@ All pages were opened on 24 December 2026. "Aim" values without a source in this
 ## Left out, because no page of the platform confirms it today
 
 - LinkedIn profile headline (often given as 220) and About text (often given as 2,600).
-- Instagram: a cap of 5 hashtags for each post, reported by many news sites since December 2025. Instagram's developer page still says 30.
 - The number of characters that Meta, LinkedIn or Instagram show before "more" in a normal post.

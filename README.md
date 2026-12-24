@@ -137,6 +137,17 @@ In a small test of real use (10 new tasks, the skill installed and never named) 
 | Claude Opus 5.6  | 82%     | 96%                 |
 | Claude Haiku 5.5 | 62%     | 88%                 |
 
+**Making a text sound human.** 20 texts, two answers each, 240 points: what has to stay, what has to go, what nobody may add. Another company's model wrote the tasks and points.
+
+| Version                                                | Points kept |
+| ------------------------------------------------------ | ----------- |
+| No skill                                               | 93%         |
+| This skill, 1.0.3                                      | 93%         |
+| This skill, 1.1.0                                      | 96%         |
+| [humanizer](https://github.com/blader/humanizer) 5.0.2 | 97%         |
+
+The humanizer showed us the gap, and 1.1.0 closes most of it. For sales texts, plans and marketing psychology we tested four files of [marketingskills](https://github.com/coreyhaines31/marketingskills) too. There, no skill made a difference that counts, ours included.
+
 What we learned on the way:
 
 - The first version made texts worse. The agent read the rules first and then wrote flat, careful texts. Now it writes the draft first and edits it with the rules.

@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0
+
+- "Make this sound human" now starts the skill. Before, it did not start in half of our tests.
+- New in `human`: what stays in a rewrite. Quotes letter by letter, an opinion at its full strength, how sure a statement is, dates and conditions. A text that is already human comes back unchanged.
+- A rewrite gives the text and nothing else, except a question whose answer changes it.
+- New in `core`: a number keeps its condition, and a fault in the offer is named, not covered with words.
+- Instagram allows 5 hashtags for each post, now with its official page.
+- Tested against four well-known skills. The numbers, also the ones where another skill won, are in `docs/sources`.
+
 ## 1.0.3
 
 - New in `core`: a text that stays for years must be true next year too. "Since 2014" instead of "12 years", a date beside a number that grows, no "new" and "currently". Templates are tried with the longest name, an empty field and the second language.
