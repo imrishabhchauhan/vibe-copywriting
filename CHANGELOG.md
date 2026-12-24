@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.0
+
+- Talks, pitches and spoken answers without slides: start from what the person really said, one sentence for one breath, one example for the whole talk, the ask last, then stop. The method follows Michael Hewitt's five steps (dump, cut, translate, picture, frame).
+- Tested on six talks: 80% and 85% of the points, against 65% and 74% with version 1.2 and 62% and 54% without a skill. The second number of each pair comes from talks that were written after the rules.
+
 ## 1.2.0
 
 - New in `copy-check.mjs`: `--against OLD` compares a rewrite with the old text. It lists lost numbers, prices, dates, links, quotes, conditions and "not", and numbers that are new.

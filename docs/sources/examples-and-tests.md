@@ -71,3 +71,14 @@ Here `humanizer` was better. It protects quotes, conditions and the strength of 
 ## The comparison of old and new text (24 December 2026)
 
 The idea of comparing a rewrite with its old text comes from https://github.com/0xBreadguy/ai-slop-lint (MIT or Apache 2.0). No code or rule text was copied. Tried on the three sample texts of that project: all dropped numbers and the dropped link were found, and also a new number in the sample that was meant to be right.
+
+## Talks and spoken answers (24 December 2026)
+
+The method (dump, cut, translate, picture, frame) comes from Michael Hewitt, https://x.com/MichaelHewitt23/status/2135420433373761861. It is written here in own words. Tested with Claude Opus 5.6 at medium effort on raw voice notes: a pitch, a meeting update, an answer on a call. Nine points for each text, judged by Claude Sonnet 5.6.
+
+| | No skill | Version 1.2 | Version 1.3 |
+|---|---|---|---|
+| Three talks, 3 runs each | 62% | 65% | 80% |
+| Three new talks, written after the rules, 2 runs each | 54% | 74% | 85% |
+
+Small invented details stay the most common fault in every column, so the text needs a check against the note.
