@@ -120,7 +120,7 @@ Yes, but less than you may expect with a strong model. We measured it on 24 Dece
 | The first draft of the model                  | 31           | 2            | 15              |
 | The draft after a second look without a skill | 20           | 13           | 15              |
 
-In a small test of real use (10 new tasks, the skill installed and never named) it started every time. Four texts were better with it, two were better without it, four had no clear winner. A run cost about three times as much, because the agent drafts, reads, edits and checks.
+In a small test of real use (10 new tasks, the skill installed and never named) it started every time. Four texts were better with it, two were better without it, four had no clear winner. A run cost about 3.5 times as much ($0.20 instead of $0.06), because the agent drafts, reads, edits and checks.
 
 **Details that a judge does not see.** 25 short requests, two answers each. Each one tests one rule or limit and gives no hint.
 
