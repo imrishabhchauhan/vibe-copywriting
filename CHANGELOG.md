@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- New in `core`: a text that stays for years must be true next year too. "Since 2014" instead of "12 years", a date beside a number that grows, no "new" and "currently". Templates are tried with the longest name, an empty field and the second language.
+
 ## 1.0.2
 
 - Names all four sister skills, says what each of them decides, and in which order they work on one job. Asked to check everything, it starts each one that fits and gives one list.
