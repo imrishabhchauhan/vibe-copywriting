@@ -74,7 +74,7 @@ Your list of unwanted words can be checked by the script: one pattern per line, 
 
 ## The family
 
-Each skill says where it ends, so one job starts one skill. They also work alone.
+Each skill has one job. It says where that job ends and which skill goes on. A job with several sides starts several of them. Each one also works alone.
 
 | You say                                                                                | Skill                                                                    |
 | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
@@ -86,7 +86,14 @@ Each skill says where it ends, so one job starts one skill. They also work alone
 
 All five with one command: [Vibe Skills](https://github.com/imrishabhchauhan/vibe-skills).
 
-On a landing page Vibe UI decides the layout and Vibe Copywriting the sentences.
+**How Vibe Copywriting works with the others:**
+
+- **A public page or an article:** Vibe SEO says first what people search and what the text must answer. Vibe Copywriting writes it. On a page, Vibe UI decides the order and the look.
+- **Title and description for search:** Vibe SEO says what they must hold. The script here counts them.
+- **What may be claimed:** the skill also reads your decisions for Vibe SEO (`SITE.md`), if you have them.
+- **Alternative texts of pictures** are written here. Buttons, errors and empty screens of a product belong to Vibe UI, which follows the names and forbidden words in your voice file.
+- **Login, reset and payment messages:** Vibe Security decides what they may reveal and who gets them.
+- **A full check** with several of them gives one list: each fault once, the worst first.
 
 ## The script
 
