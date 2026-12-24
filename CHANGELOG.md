@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- Names the new sister skill Vibe Researcher and says what it does.
+
 ## 1.1.0
 
 - "Make this sound human" now starts the skill. Before, it did not start in half of our tests.
