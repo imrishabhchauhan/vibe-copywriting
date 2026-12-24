@@ -67,3 +67,7 @@ No difference that counts. A strong model already knows this. We had written one
 | 93% | 93% | 97% | 96% |
 
 Here `humanizer` was better. It protects quotes, conditions and the strength of an opinion, and it leaves a good text alone. Version 1.1.0 does this too, in its own words. In a blind ranking of the last 10 tasks by the other model, 1.1.0 came first 8 times, `humanizer` 6, version 1.0.3 4 and no skill 2 times out of 20.
+
+## The comparison of old and new text (24 December 2026)
+
+The idea of comparing a rewrite with its old text comes from https://github.com/0xBreadguy/ai-slop-lint (MIT or Apache 2.0). No code or rule text was copied. Tried on the three sample texts of that project: all dropped numbers and the dropped link were found, and also a new number in the sample that was meant to be right.

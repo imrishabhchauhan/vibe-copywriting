@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0
+
+- New in `copy-check.mjs`: `--against OLD` compares a rewrite with the old text. It lists lost numbers, prices, dates, links, quotes, conditions and "not", and numbers that are new.
+- It also finds leftovers from a chat with an AI, such as "Great question" and "I hope this helps", and the empty line "Let that sink in".
+
 ## 1.1.1
 
 - Names the new sister skill Vibe Researcher and says what it does.

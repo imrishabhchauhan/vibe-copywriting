@@ -83,6 +83,16 @@ const cases = [
   ['emoji-list', '✅ Fast repair\n🔧 Own workshop\n🚲 All brands', '✅ Fast repair\nOwn workshop'],
   ['threes', 'It is fast, simple and safe. You get tea, coffee and cake. We wash, dry and iron.', 'It is fast, simple and safe.'],
   ['vague-button', 'Body: Your permit ends soon.\nButton: Learn more', 'Body: Your permit ends soon.\nButton: Renew my permit', { channel: 'email' }],
+  ['tail', 'We bake at 3 am. Let that sink in.', 'The water sinks in the sink.'],
+  ['chatbot', 'Great question! We open at 9:00.', 'A good question to ask is where the bread comes from.'],
+  ['chatbot', 'We open at 9:00. I hope this helps.', 'The staff helps you at the door.'],
+  ['chatbot', "Here's a polished version for you.", 'Here is a revised timetable for bus 4.'],
+  ['lost-fact', 'The course is in Lisbon.', 'The course costs 85 euros in Lisbon.', { against: 'The course costs €85 in Lisbon.' }],
+  ['lost-fact', 'You can park here.', 'You must not park here.', { against: 'You must not park here.' }],
+  ['lost-fact', 'Save 20 on shoes.', 'Save 20 percent on shoes.', { against: 'Save 20% on shoes.' }],
+  ['lost-fact', 'Read more there.', 'Read https://example.com/a there.', { against: 'Read https://example.com/a.' }],
+  ['lost-fact', 'She does not sell it.', 'She said "I do not sell it" twice.', { against: 'She said “I do not sell it” to us.' }],
+  ['added-fact', 'We bake for 500 families.', 'We bake for families.', { against: 'We bake for families.' }],
   ['unwanted', 'Our clients love it.', 'Our art class starts.', { words: ['clients? => customer', '(?:st)?ar'] }],
 ];
 for (const [rule, bad, good, options] of cases)
@@ -170,6 +180,28 @@ test('exit codes: 0 clear, 1 something, 2 could not tell', async () => {
   assert.match(unknown.stdout, /could not tell/);
 });
 
+test('a rewrite with the same facts in other forms loses nothing', () => {
+  for (const [old, now] of [
+    ['We have 1,200 students and 1,00,000 readers.', '1200 students and 100000 readers.'],
+    ['It takes three days.', 'It takes 3 days.'],
+    ['May 5 is free. You may come.', 'You may come: 5 May is free.'],
+    ['It costs $3.00.', 'It costs $3.'],
+    ['1. Bake bread\n2. Eat it', '- Bake bread\n- Eat it'],
+  ])
+    assert.deepEqual(rules(now, { against: old }).filter((r) => /^(lost|added)-fact$/.test(r)), [], now); // prettier-ignore
+  const swapped = checkText('The course costs $85.', { against: 'The course costs €85.' }).findings.map((f) => f.subject);
+  assert.deepEqual(swapped, ['€85 (line 1 of the old text)', '$85']);
+});
+
+test('--against reads the old text from a file', async () => {
+  const old = file('old.md', 'Your glasses are ready.\nWe are open until 18:00.');
+  const now = file('now.md', 'Your glasses are ready.');
+  const { code, stdout } = await run('copy-check.mjs', [now, '--against', old]);
+  assert.equal(code, 1);
+  assert.match(stdout, /lost-fact {2}18:00 \(line 2 of the old text\)/);
+  assert.equal((await run('copy-check.mjs', [old, '--against', old])).code, 0);
+});
+
 test('wrong use ends with 2 and says why', async () => {
   const good = file('one.md', 'Your glasses are ready.');
   for (const [args, message] of [
@@ -183,6 +215,7 @@ test('wrong use ends with 2 and says why', async () => {
     [[good, '--max-words', '0'], /whole number/],
     [[good, '--words', file('empty.txt', '# only a comment\n')], /word list is empty/],
     [[good, '--words', file('broken.txt', '(open\n')], /not valid/],
+    [[good, '--against', file('nothing.md', ' \n')], /old text is empty/],
     [[file('empty.md', ' \n')], /text is empty/],
   ]) {
     const { code, stderr } = await run('copy-check.mjs', args);

@@ -114,6 +114,8 @@ check  line 4  weekday  "Tuesday 9 June 2027" in 2027 is a Wednesday
          -> check which one is right
 ```
 
+After a rewrite, `--against old.md` lists every number, price, date, link, quote and "not" that got lost, and every number that is new. "€85" and "85 euros" count as the same.
+
 It knows Google, Meta and LinkedIn ads, email, WhatsApp templates and messages, SMS, posts, bios, YouTube, search titles, slides, posters, notices and films (`--channels` lists them). It counts as the platform counts: a link on X is 23 characters, and one curly quote cuts an SMS from 160 to 70.
 
 Exit code 0 means that no rule matched, 1 that there is something to look at, 2 that the script could not tell. The word patterns know English only.
