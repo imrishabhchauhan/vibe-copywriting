@@ -1,7 +1,7 @@
 {
   "name": "vibe-copywriting",
   "displayName": "Vibe Copywriting",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Write, rewrite and check copy that people read, trust and act on, with platform limits and a script that counts.",
   "author": {
     "name": "Rishabh Chauhan",

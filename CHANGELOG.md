@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Says where this skill ends and Vibe SEO begins: Vibe SEO decides what is worth writing for search and hands over a brief, this skill writes.
+
 ## 1.0.0
 
 - One short map and 14 topic files: the core, human language, simple English, and 11 channels from first screens to posts.
