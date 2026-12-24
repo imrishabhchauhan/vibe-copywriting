@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1
+
+- Names the new sister skill Vibe Marketing and says what it does.
+
 ## 1.3.0
 
 - Talks, pitches and spoken answers without slides: start from what the person really said, one sentence for one breath, one example for the whole talk, the ask last, then stop. The method follows Michael Hewitt's five steps (dump, cut, translate, picture, frame).
