@@ -1,0 +1,36 @@
+{
+  "name": "vibe-copywriting",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A skill that teaches AI coding agents to write, rewrite and check copy, with platform limits and a script that counts.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node tools/check-skill.mjs",
+    "test": "node --test --test-concurrency=1 \"test/*.test.mjs\"",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "prettier": "^3.0.0",
+    "yaml": "^2.0.0"
+  },
+  "keywords": [
+    "agent-skill",
+    "skills",
+    "copywriting",
+    "writing",
+    "marketing",
+    "email",
+    "ads"
+  ],
+  "author": "Rishabh Chauhan (https://github.com/imrishabhchauhan)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imrishabhchauhan/vibe-copywriting.git"
+  },
+  "homepage": "https://github.com/imrishabhchauhan/vibe-copywriting#readme",
+  "bugs": "https://github.com/imrishabhchauhan/vibe-copywriting/issues"
+}

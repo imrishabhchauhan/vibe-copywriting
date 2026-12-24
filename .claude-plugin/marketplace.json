@@ -1,0 +1,14 @@
+{
+  "name": "vibe-copywriting",
+  "description": "Write, rewrite and check copy that people read, trust and act on, with platform limits and a script that counts.",
+  "owner": {
+    "name": "Rishabh Chauhan"
+  },
+  "plugins": [
+    {
+      "name": "vibe-copywriting",
+      "source": "./",
+      "description": "Write, rewrite and check copy that people read, trust and act on, with platform limits and a script that counts."
+    }
+  ]
+}
