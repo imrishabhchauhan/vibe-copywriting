@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.1
+
+- A joint check with the other skills lists every fault once again. The shorter text of 1.4.0 had lost these words, and a new check now holds them.
+
 ## 1.4.0
 
 - Lighter: the skill opens everything it needs in one step and reads one file for most texts. In a new test with 24 writing jobs on two models it kept its quality (97.6% of the points against 97.7%, and 8.19 against 8.09 out of 10, by two judges) and took 28% less cost and 31 to 34% less time than 1.3.2.

@@ -4,7 +4,7 @@ description: "Use before writing, rewriting, shortening or checking any text tha
 license: MIT
 metadata:
   author: Rishabh Chauhan
-  version: "1.4.0"
+  version: "1.4.1"
 ---
 # Vibe Copywriting
 
@@ -30,7 +30,7 @@ metadata:
 | Review, check, "is this good?" | **Review.** Change nothing. "I would send it as it is" is a full answer | Faults by harm to the reader, each with its line and a better one, then ask |
 | Several channels at once | **Campaign.** One brief, all channel files in the one call. Each text has a new job | Each text in its real form |
 
-**Where this skill ends,** if the others are installed. `vibe-ui`: labels, errors and layout of a product. `vibe-seo`: what people search, search titles. `vibe-security`: what a login or payment message may reveal. `vibe-researcher`: facts to be found. `vibe-marketing`: the offer, the plan, what numbers say. `vibe-performance`: slow pages. Without `vibe-ui`, a label or an error says what happened and what to do now, with the same verb everywhere. Asked to check everything, start each that fits and give one list, worst first.
+**Where this skill ends,** if the others are installed. `vibe-ui`: labels, errors and layout of a product. `vibe-seo`: what people search, search titles. `vibe-security`: what a login or payment message may reveal. `vibe-researcher`: facts to be found. `vibe-marketing`: the offer, the plan, what numbers say. `vibe-performance`: slow pages. Without `vibe-ui`, a label or an error says what happened and what to do now, with the same verb everywhere. Asked to check everything, start each that fits and give one list: every fault once, worst first.
 
 ## 2. Edit the draft
 
