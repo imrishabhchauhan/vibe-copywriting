@@ -1,6 +1,6 @@
 {
   "name": "vibe-copywriting",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "private": true,
   "description": "A skill that teaches AI coding agents to write, rewrite and check copy, with platform limits and a script that counts.",
   "type": "module",

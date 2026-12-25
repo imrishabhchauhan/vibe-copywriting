@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.2
+
+- The text comes in the language of its reader, with the user's language below it to check. Before, a voice file with the words "English only" gave a firm in Germany an English letter.
+- A reason not to send a text at all, such as a law against cold emails or a wrong fact, stands above the text. Before, it stood below a finished text that could already be sent.
+- The report of `copy-check.mjs` says that it is not for the user. Some answers had copied it.
+- Tested on 48 new jobs with readers in other countries, two models, two judges: better on Claude Opus (+0.5 points of 10), level on Claude Sonnet, at the same cost. Level on the 24 general jobs.
+- Tried and thrown away: rules of their own for first messages to strangers. They made the messages stiffer, and no judge preferred them.
+
 ## 1.4.1
 
 - A joint check with the other skills lists every fault once again. The shorter text of 1.4.0 had lost these words, and a new check now holds them.

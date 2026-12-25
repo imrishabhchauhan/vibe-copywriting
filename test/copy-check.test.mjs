@@ -234,6 +234,7 @@ test('own words, skipped rules, JSON, UTF-16 and help', async () => {
   const wide = path.join(work, 'wide.md');
   fs.writeFileSync(wide, Buffer.from('\uFEFFNo forms. No waiting.', 'utf16le'));
   assert.match((await run('copy-check.mjs', [wide])).stdout, /fragments/);
+  assert.match(both.stdout, /the user gets the text, not this report/);
   assert.match((await run('copy-check.mjs', ['--help'])).stdout, /Exit code/);
   const list = (await run('copy-check.mjs', ['--channels'])).stdout;
   for (const name of Object.keys(CHANNELS)) assert.ok(list.includes(name), name);
