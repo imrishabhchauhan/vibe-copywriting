@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.2
+
+- A title for search starts with the full name that people type, not with an internal code.
+- A year in a title or text goes up only when the content was checked for that year. The year of a law, a report or an edition stays.
+
 ## 1.3.1
 
 - Names the new sister skill Vibe Marketing and says what it does.
