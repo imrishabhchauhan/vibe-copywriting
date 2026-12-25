@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.0
+
+- Lighter: the skill opens everything it needs in one step and reads one file for most texts. In a new test with 24 writing jobs on two models it kept its quality (97.6% of the points against 97.7%, and 8.19 against 8.09 out of 10, by two judges) and took 28% less cost and 31 to 34% less time than 1.3.2.
+- Corrected facts: WhatsApp broadcast limits, the rule on exclamation marks in Google ads, and the source for boxes that are ticked in advance.
+- The checks for every text stand in SKILL.md only. The core file holds the main line and opens when a headline must carry the text.
+
 ## 1.3.2
 
 - A title for search starts with the full name that people type, not with an internal code.
