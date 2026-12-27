@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.0
+
+- A slideshow for an app or a service starts with a trouble, a mistake or a ranking; the product comes on slide 3 or later, the last slide shows the name as people must type it, and the owner hears what the first picture in the store has to repeat.
+- A list of viral title templates shows only the winners of large channels. The answer says so and compares a title with the channel's own usual number.
+- Tested on 9 new slideshow and title jobs, two models, two judges: slideshows better in all four comparisons (+8 to +27 points of 100), titles better on Claude Sonnet and level on Claude Opus.
+
 ## 1.4.2
 
 - The text comes in the language of its reader, with the user's language below it to check. Before, a voice file with the words "English only" gave a firm in Germany an English letter.
